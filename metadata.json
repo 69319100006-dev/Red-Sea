@@ -1,0 +1,6 @@
+{
+  "name": "Red Sea ทะเลถัง - ระบบสั่งอาหารและ Chatbot อัจฉริยะ",
+  "description": "เว็บไซต์ร้านอาหารทะเลถัง Red Sea พร้อมระบบแชทบอท Red Sea Assistant สำหรับสั่งอาหาร แนะนำเมนู และตอบคำถามลูกค้า สำหรับโครงงานนักศึกษา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
